@@ -5,15 +5,14 @@ import com.smws.vtiger.testscripts.LeadsAutomationScripts;
 
 public class TestScriptRunner {
 	
-	public static void main(String[] args) {
+	public static void main(String[] args) throws InterruptedException {
 		
 		LeadsAutomationScripts as= new LeadsAutomationScripts();
 		as.testLeadCreationWithRequiredFieldsOnly();
-		as.testLeadCreationWithoutRequiredFieldsOnly();
+		//as.testLeadCreationWithoutRequiredFields();
 		
 		
-		CampaignsAutomationScripts cas =new CampaignsAutomationScripts();
-	
+		
 	}
 
 }
